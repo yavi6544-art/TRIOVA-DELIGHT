@@ -1,0 +1,51 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "A catalog product item offered by the store.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique document identifier."
+        },
+        "nameEn": {
+          "type": "string",
+          "description": "English name of the product."
+        },
+        "nameHi": {
+          "type": "string",
+          "description": "Hindi name of the product."
+        },
+        "price": {
+          "type": "integer",
+          "description": "Price of the product in INR."
+        },
+        "category": {
+          "type": "string",
+          "description": "The category of this product (e.g. stationery, notebooks, etc.)."
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "URL link to the product photo or placeholder."
+        },
+        "description": {
+          "type": "string",
+          "description": "Detailed description, specifications or clicking-link representation."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server record timestamp."
+        }
+      },
+      "required": ["nameEn", "price", "category"]
+    }
+  },
+  "firestore": {
+    "products/{productId}": {
+      "schema": "Product",
+      "description": "Durable collection storing the online product catalog."
+    }
+  }
+}

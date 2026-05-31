@@ -1,0 +1,8 @@
+{
+  "name": "Ghar Ki Delight",
+  "description": "घर की डिलाइट - स्टेशनरी, फैंसी, टॉयज, स्पोर्ट्स, गिफ्ट्स, और प्रिंटआउट्स का ऑनलाइन कैटलॉग स्टोर। आर्डर सीधे व्हाट्सएप पर भेजें।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
